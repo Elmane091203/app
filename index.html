@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAB AWs - EXAMEN</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            max-width: 600px;
+            min-width: 500px;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #1F4E78;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        .image-container {
+            margin: 20px 0;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 100%;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            min-width: 100%;
+            height: 280px;
+            display: block;
+        }
+        .info-box {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 10px;
+            text-align: left;
+        }
+        .info-box p {
+            margin: 8px 0;
+            color: #555;
+            font-size: 13px;
+        }
+        .status { color: #27ae60; font-weight: bold; }
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #999;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lab AWS – Examen</h1>
+        <p class="subtitle">Application Web avec Load Balancer, EC2, Auto Scaling et S3</p>
+        
+        <div class="image-container">
+            <img id="imageS3" src="https://lab-isi-exam-elmane.s3.us-west-2.amazonaws.com/image1.png" alt="Image" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%23f0f0f0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2220%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22%23999%22%3EChargement en cours...%3C/text%3E%3C/svg%3E'">
+        </div>
+        
+        <div class="info-box">
+            <p><strong>Architecture:</strong> Highly Available Web Application</p>
+            <p><strong>Composants:</strong> ALB + Auto Scaling + EC2 + Docker + S3</p>
+            <p><strong>Région:</strong> us-west-2 (Oregon)</p>
+            <p><strong>Versionning S3:</strong> <span class="status">✓ Activé</span></p>
+            <p><strong>Container:</strong> Docker + Nginx</p>
+        </div>
+        
+        <div class="footer">
+            <p>TP - Scalable Systems Design</p>
+            <p>© 2026 - Institut Supérieur d'Informatique (ISI)</p>
+        </div>
+    </div>
+
+</body>
+</html>
